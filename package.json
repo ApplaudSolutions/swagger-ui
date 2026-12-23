@@ -158,7 +158,7 @@
     "sass-loader": "^9.0.3",
     "sinon": "=12.0.1",
     "source-map-support": "^0.5.21",
-    "start-server-and-test": "=1.14.0",
+    "start-server-and-test": "=3.0.13",
     "tachyons-sass": "^4.9.5",
     "terser-webpack-plugin": "^4.2.3",
     "url-loader": "^4.1.1",
